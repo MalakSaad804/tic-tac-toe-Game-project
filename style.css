@@ -1,0 +1,163 @@
+DOM lecture 6
+/* body{
+    background-color:lightseagreen;
+    text-align:center;
+}
+h1{
+    color:brown;
+    background-color:lightblue;
+    margin:30px;
+    padding: 15px;
+    border-radius: 15px;
+    
+}
+.navbar{
+    background-color:lightgray;
+    padding: 10px;
+    border-radius: 15px;
+}
+.navbar a{
+    text-decoration: none;
+    color: black;
+    margin: 0 20px;
+}
+.navbar input{
+    margin: 0 20px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: lightblue;
+    color: white;
+}
+button{
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+    background-color:blue;
+    color:black;
+    cursor: pointer;
+} */
+
+/* DOM lecture7 */
+/* #box{
+    height: 100px;
+    width: 100px;
+    background-color: lightblue;
+    color: black;
+    border-radius: 10px;
+    border: 2px solid black;
+    text-align: center;
+} */
+
+/* .content{
+    color:red;
+}
+.newClass{
+    background-color: aqua;
+} */
+
+
+/* lec 8 */
+/* .div{
+    background-color: burlywood;
+    color: black;
+    border:5px solid black;
+} */
+ /* .dark{
+    background-color: black;
+    color: white;
+ }
+ .light{
+    background-color: white;
+    color: black;
+ }
+ button{
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    border: 10 solid;
+    padding: 5px;
+    margin: 5px;
+    align-items: center;
+ } */
+
+
+
+ /* lec9 tictac */
+ *{
+    margin: 0;
+    padding: 0;
+ }
+ body{
+    background-color: #DAA06D;
+    text-align: center;
+ }
+ .container{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+ }
+ .game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    gap: 1.5vmin;
+ }
+ .box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0, 0 ,1rem rgba(0 , 0 , 0 , 0.1);
+    font-size: 8vmin;
+    color: crimson;
+    background-color: beige;
+ }
+ #reset-btn{
+       padding: 1rem;
+       font-size: 1.25rem;
+       background-color: #191913;
+       color: #fff;
+       border-radius: 1rem;
+       border: none;
+ }
+ #new-btn{
+    padding: 1rem;
+       font-size: 1.25rem;
+       background-color: #191913;
+       color: #fff;
+       border-radius: 1rem;
+       border: none;
+ }
+ #msg{
+    color: #ffffc7;
+    font-size: 8vmin;
+ }
+#msg-container {
+    position: fixed;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: brown;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    z-index: 100;
+}
+
+.hide {
+    display: none !important;
+}
+
+.x-color {
+    color: #0ed15f;
+}
+
+.o-color {
+    color: #ffffff;
+    text-shadow: 0 0 3px #01411C, 0 0 3px #01411C;
+}
